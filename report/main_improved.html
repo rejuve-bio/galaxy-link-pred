@@ -7999,151 +7999,17 @@ Replaces random placeholder features with <strong>meaningful graph structure fea
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
 <pre>Computing structural features...
 
-ei torch.Size([2, 78684])
-ei torch.Size([2, 40281])
-ei torch.Size([2, 15028])
-ei torch.Size([2, 2130])
-ei torch.Size([2, 1895])
-ei torch.Size([2, 1753])
-ei torch.Size([2, 1675])
-ei torch.Size([2, 1244])
-ei torch.Size([2, 844])
-ei torch.Size([2, 824])
-ei torch.Size([2, 78])
-ei torch.Size([2, 40])
   ✅ toolinput      : torch.Size([78684, 64])
-ei torch.Size([2, 78684])
-ei torch.Size([2, 40281])
-ei torch.Size([2, 15028])
-ei torch.Size([2, 2130])
-ei torch.Size([2, 1895])
-ei torch.Size([2, 1753])
-ei torch.Size([2, 1675])
-ei torch.Size([2, 1244])
-ei torch.Size([2, 844])
-ei torch.Size([2, 824])
-ei torch.Size([2, 78])
-ei torch.Size([2, 40])
   ✅ tooloutput     : torch.Size([40281, 64])
-ei torch.Size([2, 78684])
-ei torch.Size([2, 40281])
-ei torch.Size([2, 15028])
-ei torch.Size([2, 2130])
-ei torch.Size([2, 1895])
-ei torch.Size([2, 1753])
-ei torch.Size([2, 1675])
-ei torch.Size([2, 1244])
-ei torch.Size([2, 844])
-ei torch.Size([2, 824])
-ei torch.Size([2, 78])
-ei torch.Size([2, 40])
   ✅ tool           : torch.Size([15034, 64])
-ei torch.Size([2, 78684])
-ei torch.Size([2, 40281])
-ei torch.Size([2, 15028])
-ei torch.Size([2, 2130])
-ei torch.Size([2, 1895])
-ei torch.Size([2, 1753])
-ei torch.Size([2, 1675])
-ei torch.Size([2, 1244])
-ei torch.Size([2, 844])
-ei torch.Size([2, 824])
-ei torch.Size([2, 78])
-ei torch.Size([2, 40])
   ✅ output         : torch.Size([1895, 64])
-ei torch.Size([2, 78684])
-ei torch.Size([2, 40281])
-ei torch.Size([2, 15028])
-ei torch.Size([2, 2130])
-ei torch.Size([2, 1895])
-ei torch.Size([2, 1753])
-ei torch.Size([2, 1675])
-ei torch.Size([2, 1244])
-ei torch.Size([2, 844])
-ei torch.Size([2, 824])
-ei torch.Size([2, 78])
-ei torch.Size([2, 40])
   ✅ step           : torch.Size([1753, 64])
-ei torch.Size([2, 78684])
-ei torch.Size([2, 40281])
-ei torch.Size([2, 15028])
-ei torch.Size([2, 2130])
-ei torch.Size([2, 1895])
-ei torch.Size([2, 1753])
-ei torch.Size([2, 1675])
-ei torch.Size([2, 1244])
-ei torch.Size([2, 844])
-ei torch.Size([2, 824])
-ei torch.Size([2, 78])
-ei torch.Size([2, 40])
   ✅ input          : torch.Size([844, 64])
-ei torch.Size([2, 78684])
-ei torch.Size([2, 40281])
-ei torch.Size([2, 15028])
-ei torch.Size([2, 2130])
-ei torch.Size([2, 1895])
-ei torch.Size([2, 1753])
-ei torch.Size([2, 1675])
-ei torch.Size([2, 1244])
-ei torch.Size([2, 844])
-ei torch.Size([2, 824])
-ei torch.Size([2, 78])
-ei torch.Size([2, 40])
   ✅ category       : torch.Size([123, 64])
-ei torch.Size([2, 78684])
-ei torch.Size([2, 40281])
-ei torch.Size([2, 15028])
-ei torch.Size([2, 2130])
-ei torch.Size([2, 1895])
-ei torch.Size([2, 1753])
-ei torch.Size([2, 1675])
-ei torch.Size([2, 1244])
-ei torch.Size([2, 844])
-ei torch.Size([2, 824])
-ei torch.Size([2, 78])
-ei torch.Size([2, 40])
   ✅ workflow       : torch.Size([78, 64])
 
 ✅ Structural features computed!
 </pre>
-</div>
-</div>
-</div>
-</div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noInput">
-<div class="jp-Cell-outputWrapper">
-<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
-</div>
-<div class="jp-OutputArea jp-Cell-outputArea">
-<div class="jp-OutputArea-child jp-OutputArea-executeResult">
-<div class="jp-RenderedText jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/plain" tabindex="0">
-<pre>dict_items([(('toolinput', 'tool_has_input', 'tool'), tensor([[  760,  3844,  3839,  ..., 78681, 78683, 78680],
-        [    0,     1,     1,  ..., 15033, 15033, 15033]], device='mps:0')), (('tool', 'tool_has_output', 'tooloutput'), tensor([[    0,     1,     1,  ..., 15027, 15028, 15030],
-        [  924,  2616,  2621,  ..., 40278, 40279, 40280]], device='mps:0')), (('category', 'has_tool', 'tool'), tensor([[   18,    18,    18,  ...,   121,   121,   122],
-        [  472,   546,   563,  ..., 14976, 15016, 14967]], device='mps:0')), (('step', 'step_feeds_into', 'step'), tensor([[   0,    1,    2,  ..., 1748, 1749, 1750],
-        [  14,   15,   16,  ..., 1750, 1751, 1752]], device='mps:0')), (('step', 'step_generates', 'output'), tensor([[  14,   15,   16,  ..., 1751, 1751, 1752],
-        [   0,    1,    2,  ..., 1893, 1892, 1894]], device='mps:0')), (('workflow', 'has_step', 'step'), tensor([[   0,    0,    0,  ...,   77,   77,   77],
-        [  20,   59,   24,  ..., 1747, 1718, 1741]], device='mps:0')), (('step', 'next_step', 'step'), tensor([[   0,    1,    2,  ..., 1749, 1750, 1751],
-        [   1,    2,    3,  ..., 1750, 1751, 1752]], device='mps:0')), (('step', 'step_uses_tool', 'tool'), tensor([[  14,   15,   16,  ..., 1750, 1751, 1752],
-        [   0,    0,    1,  ...,   17,   26,   67]], device='mps:0')), (('step', 'step_requires', 'input'), tensor([[   0,    1,    2,  ..., 1746, 1747, 1751],
-        [   0,    1,    2,  ...,  841,  842,  843]], device='mps:0')), (('workflow', 'workflow_uses_tool', 'tool'), tensor([[  0,   0,   0,  ...,  77,  77,  77],
-        [ 25,  23,   7,  ...,  10,  37, 399]], device='mps:0')), (('category', 'has_workflow', 'workflow'), tensor([[ 0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  1,  2,  2,  2,  3,
-          3,  3,  3,  4,  4,  5,  5,  5,  5,  5,  5,  5,  5,  5,  5,  5,  5,  6,
-          6,  6,  6,  7,  7,  7,  7,  8,  9,  9,  9,  9, 10, 10, 11, 12, 13, 13,
-         13, 13, 13, 13, 13, 14, 14, 14, 14, 14, 14, 14, 14, 15, 15, 15, 15, 15,
-         16, 16, 16, 17, 17, 17],
-        [ 0,  1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17,
-         18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35,
-         36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53,
-         54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71,
-         72, 73, 74, 75, 76, 77]], device='mps:0')), (('output', 'feeds_into', 'input'), tensor([[ 543,  638,  760,  759,  752,  751,  973,  994, 1040, 1057, 1114, 1115,
-         1116, 1333, 1364, 1611, 1679, 1680, 1682, 1689, 1748, 1760, 1762, 1765,
-         1787, 1791, 1794, 1796, 1803, 1771, 1806, 1806, 1809, 1810, 1814, 1815,
-         1821, 1824, 1830, 1838],
-        [ 124,  156,  208,  209,  210,  211,  344,  354,  390,  407,  425,  426,
-          427,  512,  525,  687,  744,  745,  746,  748,  780,  784,  788,  789,
-          796,  798,  799,  800,  801,  803,  804,  805,  806,  807,  810,  811,
-          812,  814,  815,  818]], device='mps:0'))])</pre>
 </div>
 </div>
 </div>
@@ -8195,15 +8061,11 @@ This is an <strong>edge prediction task</strong>: Given two nodes, predict if an
 ('step', 'step_feeds_into', 'step')
 Using edge type: ('step', 'step_feeds_into', 'step')
 
-num_edges 2130
-perm tensor([ 508,  472,  397,  ...,  886,  700, 1907])
-Shuffled edge_index: tensor([[ 436,  411,  330,  ...,  748,  586, 1569],
-        [ 442,  416,  350,  ...,  752,  590, 1570]], device='mps:0')
 Total edges: 2,130, Train: 1,704, Val: 213, Test: 213
 
-Train: 1,704 pos + 1,240 neg
-Val:   213 pos + 111 neg
-Test:  213 pos + 110 neg
+Train: 1,704 pos + 1,239 neg
+Val:   213 pos + 115 neg
+Test:  213 pos + 113 neg
 
 ✅ Splits created!
 </pre>
@@ -8258,14 +8120,14 @@ After filtering, we verify the supervision edge type (step→step) still exists<
 <pre>================================================================================
 FILTERING INVALID EDGE TYPES
 ================================================================================
-nt  toolinput
-nt  tooloutput
-nt  tool
-nt  output
-nt  step
-nt  input
-nt  category
-nt  workflow
+toolinput
+tooloutput
+tool
+output
+step
+input
+category
+workflow
 
 Valid node types: ['category', 'input', 'output', 'step', 'tool', 'toolinput', 'tooloutput', 'workflow']
 Valid edge types: 12/12
@@ -8609,18 +8471,18 @@ TEST RESULTS
 ================================================================================
 
 📊 Performance:
-   AUC-ROC:     0.8948
-   Avg Prec:    0.9315
-   Accuracy:    0.8514
+   AUC-ROC:     0.9109
+   Avg Prec:    0.9316
+   Accuracy:    0.8804
 
 📋 Confusion Matrix:
-   TN: 78  FP: 32
-   FN: 16  TP: 197
+   TN: 81  FP: 32
+   FN: 7  TP: 206
 
 📈 Metrics:
-   Precision: 0.8603
-   Recall:    0.9249
-   F1:        0.8914
+   Precision: 0.8655
+   Recall:    0.9671
+   F1:        0.9135
 ================================================================================
 </pre>
 </div>
