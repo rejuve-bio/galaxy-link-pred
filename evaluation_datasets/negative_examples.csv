@@ -1,0 +1,201 @@
+case_id,workflow_category,complexity,current_step,incorrect_next_step,error_type,confidence_level
+NEG_REV_0001,galaxyproject sars-cov-2,Medium,MergeSamFiles,"Filter SAM or BAM, output SAM or BAM",reversed_workflow,0.1
+NEG_CAT_0002,galaxyproject sars-cov-2,Medium,Input dataset,Cut,wrong_category,0.05
+NEG_REV_0003,galaxyproject sars-cov-2,Simple,FastQC,Faster Download and Extract Reads in FASTQ,reversed_workflow,0.1
+NEG_CAT_0004,galaxyproject sars-cov-2,Simple,Input dataset,Cut,wrong_category,0.05
+NEG_REV_0005,galaxyproject sars-cov-2,Medium,MergeSamFiles,"Filter SAM or BAM, output SAM or BAM",reversed_workflow,0.1
+NEG_CAT_0006,galaxyproject sars-cov-2,Medium,Input dataset collection,Cut,wrong_category,0.05
+NEG_REV_0007,galaxyproject sars-cov-2,Simple,FastQC,Input dataset collection,reversed_workflow,0.1
+NEG_CAT_0008,galaxyproject sars-cov-2,Simple,Input dataset collection,Cut,wrong_category,0.05
+NEG_REV_0009,galaxyproject sars-cov-2,Simple,Create assemblies with Unicycler,Input dataset,reversed_workflow,0.1
+NEG_CAT_0010,galaxyproject sars-cov-2,Simple,Input dataset,Cut,wrong_category,0.05
+NEG_REV_0011,galaxyproject sars-cov-2,Simple,Create assemblies with Unicycler,Input dataset,reversed_workflow,0.1
+NEG_CAT_0012,galaxyproject sars-cov-2,Simple,Input dataset,Cut,wrong_category,0.05
+NEG_REV_0013,galaxyproject sars-cov-2,Simple,Create assemblies with Unicycler,Input dataset,reversed_workflow,0.1
+NEG_CAT_0014,galaxyproject sars-cov-2,Simple,Input dataset,Cut,wrong_category,0.05
+NEG_REV_0015,galaxyproject sars-cov-2,Complex,MAFFT,Collapse Collection,reversed_workflow,0.1
+NEG_CAT_0016,galaxyproject sars-cov-2,Complex,Input dataset,Cut,wrong_category,0.05
+NEG_REV_0017,galaxyproject sars-cov-2,Medium,SnpSift Extract Fields,SnpEff eff:,reversed_workflow,0.1
+NEG_CAT_0018,galaxyproject sars-cov-2,Medium,Input dataset,Cut,wrong_category,0.05
+NEG_REV_0019,galaxyproject sars-cov-2,Medium,MarkDuplicates,"Filter SAM or BAM, output SAM or BAM",reversed_workflow,0.1
+NEG_CAT_0020,galaxyproject sars-cov-2,Medium,Input dataset collection,Cut,wrong_category,0.05
+NEG_REV_0021,galaxyproject sars-cov-2,Medium,MarkDuplicates,Bowtie2,reversed_workflow,0.1
+NEG_CAT_0022,galaxyproject sars-cov-2,Medium,Input dataset collection,Cut,wrong_category,0.05
+NEG_REV_0023,galaxyproject sars-cov-2,Medium,MarkDuplicates,Bowtie2,reversed_workflow,0.1
+NEG_CAT_0024,galaxyproject sars-cov-2,Medium,Input dataset,Cut,wrong_category,0.05
+NEG_REV_0025,galaxyproject sars-cov-2,Simple,FASTTREE,tranalign,reversed_workflow,0.1
+NEG_CAT_0026,galaxyproject sars-cov-2,Simple,Input dataset,Cut,wrong_category,0.05
+NEG_REV_0027,galaxyproject sars-cov-2,Medium,Compound conversion,Split file,reversed_workflow,0.1
+NEG_CAT_0028,galaxyproject sars-cov-2,Medium,Input dataset,Cut,wrong_category,0.05
+NEG_REV_0029,galaxyproject sars-cov-2,Simple,Compound conversion,Input dataset,reversed_workflow,0.1
+NEG_CAT_0030,galaxyproject sars-cov-2,Simple,Input dataset,Cut,wrong_category,0.05
+NEG_REV_0031,galaxyproject sars-cov-2,Simple,Compound conversion,Input dataset,reversed_workflow,0.1
+NEG_CAT_0032,galaxyproject sars-cov-2,Simple,Input dataset,Cut,wrong_category,0.05
+NEG_REV_0033,galaxyproject sars-cov-2,Simple,Split file,Concatenate datasets,reversed_workflow,0.1
+NEG_CAT_0034,galaxyproject sars-cov-2,Simple,Input dataset collection,Cut,wrong_category,0.05
+NEG_REV_0035,galaxyproject sars-cov-2,Medium,Max SuCOS score,Split file,reversed_workflow,0.1
+NEG_CAT_0036,galaxyproject sars-cov-2,Medium,Input dataset collection,Cut,wrong_category,0.05
+NEG_REV_0037,galaxyproject sars-cov-2,Simple,Max SuCOS score,Input dataset,reversed_workflow,0.1
+NEG_CAT_0038,galaxyproject sars-cov-2,Simple,Input dataset,Cut,wrong_category,0.05
+NEG_REV_0039,galaxyproject sars-cov-2,Simple,Split file,Collapse Collection,reversed_workflow,0.1
+NEG_CAT_0040,galaxyproject sars-cov-2,Simple,Input dataset collection,Cut,wrong_category,0.05
+NEG_REV_0041,galaxyproject sars-cov-2,Simple,Collapse Collection,Change title,reversed_workflow,0.1
+NEG_CAT_0042,galaxyproject sars-cov-2,Simple,Input dataset collection,Cut,wrong_category,0.05
+NEG_REV_0043,galaxyproject sars-cov-2,Simple,Select first,Input parameter,reversed_workflow,0.1
+NEG_CAT_0044,galaxyproject sars-cov-2,Simple,Input parameter,Cut,wrong_category,0.05
+NEG_REV_0045,galaxyproject sars-cov-2,Complex,Select first,Remove beginning,reversed_workflow,0.1
+NEG_CAT_0046,galaxyproject sars-cov-2,Complex,Input dataset,Cut,wrong_category,0.05
+NEG_REV_0047,galaxyproject sars-cov-2,Simple,XChem TransFS Scoring,XChem Docking,reversed_workflow,0.1
+NEG_CAT_0048,galaxyproject sars-cov-2,Simple,Input dataset,Cut,wrong_category,0.05
+NEG_REV_0049,galaxyproject sars-cov-2,Simple,XChem TransFS Scoring,XChem Docking,reversed_workflow,0.1
+NEG_CAT_0050,galaxyproject sars-cov-2,Simple,Input dataset,Cut,wrong_category,0.05
+NEG_REV_0051,galaxyproject sars-cov-2,Simple,XChem TransFS Scoring,XChem Docking,reversed_workflow,0.1
+NEG_CAT_0052,galaxyproject sars-cov-2,Simple,Input dataset collection,Cut,wrong_category,0.05
+NEG_REV_0053,galaxy-synbiocad,Medium,Score Pathway,Thermo,reversed_workflow,0.1
+NEG_CAT_0054,galaxy-synbiocad,Medium,Input dataset collection,MultiQC,wrong_category,0.05
+NEG_REV_0055,galaxy-synbiocad,Medium,Score Pathway,Thermo,reversed_workflow,0.1
+NEG_CAT_0056,galaxy-synbiocad,Medium,Input dataset,MultiQC,wrong_category,0.05
+NEG_REV_0057,galaxy-synbiocad,Medium,Score Pathway,Thermo,reversed_workflow,0.1
+NEG_CAT_0058,galaxy-synbiocad,Medium,Input parameter,MultiQC,wrong_category,0.05
+NEG_REV_0059,ibisba workflows,Simple,OptDoE,Selenzyme,reversed_workflow,0.1
+NEG_CAT_0060,ibisba workflows,Simple,Input dataset,MultiQC,wrong_category,0.05
+NEG_REV_0061,ibisba workflows,Medium,OptDoE,Parts Genie,reversed_workflow,0.1
+NEG_CAT_0062,ibisba workflows,Medium,Input dataset,MultiQC,wrong_category,0.05
+NEG_REV_0063,ibisba workflows,Medium,OptDoE,Parts Genie,reversed_workflow,0.1
+NEG_CAT_0064,ibisba workflows,Medium,Input parameter,MultiQC,wrong_category,0.05
+NEG_REV_0065,ibisba workflows,Medium,OptDoE,Parts Genie,reversed_workflow,0.1
+NEG_CAT_0066,ibisba workflows,Medium,Input parameter,MultiQC,wrong_category,0.05
+NEG_REV_0067,ibisba workflows,Simple,OptDoE,Input dataset,reversed_workflow,0.1
+NEG_CAT_0068,ibisba workflows,Simple,Input dataset,MultiQC,wrong_category,0.05
+NEG_REV_0069,galaxy-synbiocad,Medium,Pathways to SBML,toolshed.g2.bx.psu.edu/repos/tduigou/rptools_rpcompletion/rptools_rpcompletion/6.5.0+galaxy0,reversed_workflow,0.1
+NEG_CAT_0070,galaxy-synbiocad,Medium,Input parameter,MultiQC,wrong_category,0.05
+NEG_REV_0071,galaxy-synbiocad,Medium,Pathways to SBML,toolshed.g2.bx.psu.edu/repos/tduigou/rptools_rpcompletion/rptools_rpcompletion/6.5.0+galaxy0,reversed_workflow,0.1
+NEG_CAT_0072,galaxy-synbiocad,Medium,Pick SBML Model,MultiQC,wrong_category,0.05
+NEG_REV_0073,galaxy-synbiocad,Medium,Pathways to SBML,toolshed.g2.bx.psu.edu/repos/tduigou/rptools_rpcompletion/rptools_rpcompletion/6.5.0+galaxy0,reversed_workflow,0.1
+NEG_CAT_0074,galaxy-synbiocad,Medium,RRules Parser,MultiQC,wrong_category,0.05
+NEG_REV_0075,ibisba workflows,Complex,Rank Pathways,FBA,reversed_workflow,0.1
+NEG_CAT_0076,ibisba workflows,Complex,Input parameter,MultiQC,wrong_category,0.05
+NEG_REV_0077,ibisba workflows,Complex,Rank Pathways,FBA,reversed_workflow,0.1
+NEG_CAT_0078,ibisba workflows,Complex,RetroRules,MultiQC,wrong_category,0.05
+NEG_REV_0079,ibisba workflows,Simple,Rank Pathways,FBA,reversed_workflow,0.1
+NEG_CAT_0080,ibisba workflows,Simple,Input dataset,MultiQC,wrong_category,0.05
+NEG_REV_0081,ibisba workflows,Simple,Rank Pathways,Input parameter,reversed_workflow,0.1
+NEG_CAT_0082,ibisba workflows,Simple,Input parameter,MultiQC,wrong_category,0.05
+NEG_REV_0083,ibisba workflows,Simple,Rank Pathways,Input parameter,reversed_workflow,0.1
+NEG_CAT_0084,ibisba workflows,Simple,Input parameter,MultiQC,wrong_category,0.05
+NEG_REV_0085,galaxyproject sars-cov-2,Expert,SnpSift Extract Fields,SnpEff eff:,reversed_workflow,0.1
+NEG_CAT_0086,galaxyproject sars-cov-2,Expert,Input dataset,Cut,wrong_category,0.05
+NEG_REV_0087,galaxyproject sars-cov-2,Complex,SnpSift Extract Fields,SnpEff eff:,reversed_workflow,0.1
+NEG_CAT_0088,galaxyproject sars-cov-2,Complex,Input dataset,Cut,wrong_category,0.05
+NEG_REV_0089,galaxyproject sars-cov-2,Medium,SnpSift Extract Fields,SnpEff eff:,reversed_workflow,0.1
+NEG_CAT_0090,galaxyproject sars-cov-2,Medium,Input dataset,Cut,wrong_category,0.05
+NEG_REV_0091,galaxyproject sars-cov-2,Expert,SnpSift Extract Fields,SnpEff eff:,reversed_workflow,0.1
+NEG_CAT_0092,galaxyproject sars-cov-2,Expert,Input dataset,Cut,wrong_category,0.05
+NEG_REV_0093,galaxyproject sars-cov-2,Complex,SnpSift Extract Fields,SnpEff eff:,reversed_workflow,0.1
+NEG_CAT_0094,galaxyproject sars-cov-2,Complex,Input dataset,Cut,wrong_category,0.05
+NEG_REV_0095,galaxyproject sars-cov-2,Medium,SnpSift Extract Fields,SnpEff eff:,reversed_workflow,0.1
+NEG_CAT_0096,galaxyproject sars-cov-2,Medium,Input dataset,Cut,wrong_category,0.05
+NEG_REV_0097,galaxyproject sars-cov-2,Simple,fastp,Faster Download and Extract Reads in FASTQ,reversed_workflow,0.1
+NEG_CAT_0098,galaxyproject sars-cov-2,Simple,Input dataset,Cut,wrong_category,0.05
+NEG_REV_0099,galaxyproject sars-cov-2,Medium,gffread,Cuffmerge,reversed_workflow,0.1
+NEG_CAT_0100,galaxyproject sars-cov-2,Medium,Input dataset,Cut,wrong_category,0.05
+NEG_REV_0101,galaxyproject sars-cov-2,Simple,gffread,Cuffmerge,reversed_workflow,0.1
+NEG_CAT_0102,galaxyproject sars-cov-2,Simple,Input dataset,Cut,wrong_category,0.05
+NEG_REV_0103,galaxyproject sars-cov-2,Simple,NCBI BLAST+ makeblastdb,Input dataset,reversed_workflow,0.1
+NEG_CAT_0104,galaxyproject sars-cov-2,Simple,Input dataset,Cut,wrong_category,0.05
+NEG_REV_0105,galaxyproject sars-cov-2,Complex,Create assemblies with Unicycler,Samtools fastx,reversed_workflow,0.1
+NEG_CAT_0106,galaxyproject sars-cov-2,Complex,Input dataset,Cut,wrong_category,0.05
+NEG_REV_0107,galaxyproject sars-cov-2,Simple,NCBI BLAST+ makeblastdb,Input dataset,reversed_workflow,0.1
+NEG_CAT_0108,galaxyproject sars-cov-2,Simple,Input dataset,Cut,wrong_category,0.05
+NEG_REV_0109,galaxyproject sars-cov-2,Complex,gffread,StringTie merge,reversed_workflow,0.1
+NEG_CAT_0110,galaxyproject sars-cov-2,Complex,Input dataset,Cut,wrong_category,0.05
+NEG_REV_0111,galaxyproject sars-cov-2,Medium,gffread,StringTie merge,reversed_workflow,0.1
+NEG_CAT_0112,galaxyproject sars-cov-2,Medium,Input dataset,Cut,wrong_category,0.05
+NEG_REV_0113,galaxyproject sars-cov-2,Medium,gffread,StringTie merge,reversed_workflow,0.1
+NEG_CAT_0114,galaxyproject sars-cov-2,Medium,Input dataset,Cut,wrong_category,0.05
+NEG_REV_0115,galaxyproject sars-cov-2,Simple,NCBI BLAST+ makeblastdb,Input dataset,reversed_workflow,0.1
+NEG_CAT_0116,galaxyproject sars-cov-2,Simple,Input dataset,Cut,wrong_category,0.05
+NEG_REV_0117,galaxyproject sars-cov-2,Complex,TopHat,Samtools fastx,reversed_workflow,0.1
+NEG_CAT_0118,galaxyproject sars-cov-2,Complex,Input dataset,Cut,wrong_category,0.05
+NEG_REV_0119,galaxyproject sars-cov-2,Simple,TopHat,Input dataset,reversed_workflow,0.1
+NEG_CAT_0120,galaxyproject sars-cov-2,Simple,Input dataset,Cut,wrong_category,0.05
+NEG_REV_0121,galaxyproject sars-cov-2,Simple,Cuffmerge,Input dataset,reversed_workflow,0.1
+NEG_CAT_0122,galaxyproject sars-cov-2,Simple,Input dataset,Cut,wrong_category,0.05
+NEG_REV_0123,galaxyproject sars-cov-2,Simple,NCBI BLAST+ makeblastdb,UniProt,reversed_workflow,0.1
+NEG_CAT_0124,galaxyproject sars-cov-2,Simple,UniProt,Cut,wrong_category,0.05
+NEG_REV_0125,galaxyproject sars-cov-2,Simple,NCBI BLAST+ makeblastdb,Input dataset,reversed_workflow,0.1
+NEG_CAT_0126,galaxyproject sars-cov-2,Simple,Input dataset,Cut,wrong_category,0.05
+NEG_REV_0127,"eosc-life wp3, euro-bioimaging, ibisba workflows",Expert,ExportToSpreadsheet,MeasureImageIntensity,reversed_workflow,0.1
+NEG_CAT_0128,"eosc-life wp3, euro-bioimaging, ibisba workflows",Expert,Starting Modules,MultiQC,wrong_category,0.05
+NEG_REV_0129,galaxy climate,Medium,Datamash,Text reformatting,reversed_workflow,0.1
+NEG_CAT_0130,galaxy climate,Medium,Copernicus Essential Climate Variables,MultiQC,wrong_category,0.05
+NEG_REV_0131,pndb,Simple,Calculate community metrics,Input dataset,reversed_workflow,0.1
+NEG_CAT_0132,pndb,Simple,Input dataset,MultiQC,wrong_category,0.05
+NEG_REV_0133,nanogalaxy,Simple,Map with minimap2,Input dataset,reversed_workflow,0.1
+NEG_CAT_0134,nanogalaxy,Simple,Input dataset,MultiQC,wrong_category,0.05
+NEG_REV_0135,nanogalaxy,Simple,Map with minimap2,Input dataset,reversed_workflow,0.1
+NEG_CAT_0136,nanogalaxy,Simple,Input dataset,MultiQC,wrong_category,0.05
+NEG_REV_0137,nanogalaxy,Medium,Racon,BAM-to-SAM,reversed_workflow,0.1
+NEG_CAT_0138,nanogalaxy,Medium,Input dataset,MultiQC,wrong_category,0.05
+NEG_REV_0139,nanogalaxy,Simple,Create assemblies with Unicycler,Input dataset,reversed_workflow,0.1
+NEG_CAT_0140,nanogalaxy,Simple,Input dataset,MultiQC,wrong_category,0.05
+NEG_REV_0141,nanogalaxy,Simple,Create assemblies with Unicycler,Input dataset,reversed_workflow,0.1
+NEG_CAT_0142,nanogalaxy,Simple,Input dataset,MultiQC,wrong_category,0.05
+NEG_REV_0143,nanogalaxy,Simple,Create assemblies with Unicycler,Input dataset,reversed_workflow,0.1
+NEG_CAT_0144,nanogalaxy,Simple,Input dataset,MultiQC,wrong_category,0.05
+NEG_REV_0145,nanogalaxy,Medium,Replace Text,Reverse,reversed_workflow,0.1
+NEG_CAT_0146,nanogalaxy,Medium,Input dataset,MultiQC,wrong_category,0.05
+NEG_REV_0147,galaxy climate,Medium,Replace,NetCDF xarray Selection,reversed_workflow,0.1
+NEG_CAT_0148,galaxy climate,Medium,Input dataset,MultiQC,wrong_category,0.05
+NEG_REV_0149,galaxy climate,Medium,Replace,NetCDF xarray Selection,reversed_workflow,0.1
+NEG_CAT_0150,galaxy climate,Medium,Input dataset,MultiQC,wrong_category,0.05
+NEG_REV_0151,usegalaxy-eu,Complex,ChiRA extract,ChiRA qauntify,reversed_workflow,0.1
+NEG_CAT_0152,usegalaxy-eu,Complex,Input dataset,MultiQC,wrong_category,0.05
+NEG_REV_0153,usegalaxy-eu,Simple,ChiRA extract,Input dataset,reversed_workflow,0.1
+NEG_CAT_0154,usegalaxy-eu,Simple,Input dataset,MultiQC,wrong_category,0.05
+NEG_REV_0155,usegalaxy-eu,Simple,ChiRA extract,Input dataset,reversed_workflow,0.1
+NEG_CAT_0156,usegalaxy-eu,Simple,Input dataset,MultiQC,wrong_category,0.05
+NEG_REV_0157,usegalaxy-eu,Simple,ChiRA extract,Input dataset,reversed_workflow,0.1
+NEG_CAT_0158,usegalaxy-eu,Simple,Input dataset,MultiQC,wrong_category,0.05
+NEG_REV_0159,usegalaxy-eu,Simple,ChiRA extract,Input dataset,reversed_workflow,0.1
+NEG_CAT_0160,usegalaxy-eu,Simple,Input dataset,MultiQC,wrong_category,0.05
+NEG_REV_0161,usegalaxy-eu,Complex,ChiRA extract,ChiRA qauntify,reversed_workflow,0.1
+NEG_CAT_0162,usegalaxy-eu,Complex,Input dataset,MultiQC,wrong_category,0.05
+NEG_REV_0163,usegalaxy-eu,Simple,ChiRA extract,Input dataset,reversed_workflow,0.1
+NEG_CAT_0164,usegalaxy-eu,Simple,Input dataset,MultiQC,wrong_category,0.05
+NEG_REV_0165,usegalaxy-eu,Simple,ChiRA extract,Input dataset,reversed_workflow,0.1
+NEG_CAT_0166,usegalaxy-eu,Simple,Input dataset,MultiQC,wrong_category,0.05
+NEG_REV_0167,usegalaxy-eu,Simple,ChiRA extract,Input dataset,reversed_workflow,0.1
+NEG_CAT_0168,usegalaxy-eu,Simple,Input dataset,MultiQC,wrong_category,0.05
+NEG_REV_0169,usegalaxy-eu,Simple,ChiRA extract,Input dataset,reversed_workflow,0.1
+NEG_CAT_0170,usegalaxy-eu,Simple,Input dataset,MultiQC,wrong_category,0.05
+NEG_REV_0171,italy-covid-data-portal,Medium,Bowtie2,fastp,reversed_workflow,0.1
+NEG_CAT_0172,italy-covid-data-portal,Medium,Input dataset,MultiQC,wrong_category,0.05
+NEG_REV_0173,italy-covid-data-portal,Medium,Bowtie2,fastp,reversed_workflow,0.1
+NEG_CAT_0174,italy-covid-data-portal,Medium,Input dataset,MultiQC,wrong_category,0.05
+NEG_REV_0175,ibisba workflows,Medium,"Filter SAM or BAM, output SAM or BAM",Map with BWA-MEM,reversed_workflow,0.1
+NEG_CAT_0176,ibisba workflows,Medium,Input dataset,MultiQC,wrong_category,0.05
+NEG_REV_0177,ibisba workflows,Medium,"Filter SAM or BAM, output SAM or BAM",Map with BWA-MEM,reversed_workflow,0.1
+NEG_CAT_0178,ibisba workflows,Medium,Input dataset,MultiQC,wrong_category,0.05
+NEG_REV_0179,integrated and urban plant pathology laboratory,Simple,Convert Kraken,Kraken2,reversed_workflow,0.1
+NEG_CAT_0180,integrated and urban plant pathology laboratory,Simple,Kraken2,MultiQC,wrong_category,0.05
+NEG_REV_0181,integrated and urban plant pathology laboratory,Medium,Shovill,SamToFastq,reversed_workflow,0.1
+NEG_CAT_0182,integrated and urban plant pathology laboratory,Medium,FASTA Merge Files and Filter Unique Sequences,MultiQC,wrong_category,0.05
+NEG_REV_0183,integrated and urban plant pathology laboratory,Simple,Convert Kraken,Kraken2,reversed_workflow,0.1
+NEG_CAT_0184,integrated and urban plant pathology laboratory,Simple,Input dataset,MultiQC,wrong_category,0.05
+NEG_REV_0185,integrated and urban plant pathology laboratory,Simple,Convert Kraken,Kraken2,reversed_workflow,0.1
+NEG_CAT_0186,integrated and urban plant pathology laboratory,Simple,Input dataset,MultiQC,wrong_category,0.05
+NEG_REV_0187,integrated and urban plant pathology laboratory,Medium,Shovill,SamToFastq,reversed_workflow,0.1
+NEG_CAT_0188,integrated and urban plant pathology laboratory,Medium,FASTA Merge Files and Filter Unique Sequences,MultiQC,wrong_category,0.05
+NEG_REV_0189,integrated and urban plant pathology laboratory,Medium,Shovill,SamToFastq,reversed_workflow,0.1
+NEG_CAT_0190,integrated and urban plant pathology laboratory,Medium,Input dataset,MultiQC,wrong_category,0.05
+NEG_REV_0191,integrated and urban plant pathology laboratory,Medium,Shovill,SamToFastq,reversed_workflow,0.1
+NEG_CAT_0192,integrated and urban plant pathology laboratory,Medium,Input dataset,MultiQC,wrong_category,0.05
+NEG_REV_0193,intergalactic workflow commission (iwc),Expert,Split file,Cut,reversed_workflow,0.1
+NEG_CAT_0194,intergalactic workflow commission (iwc),Expert,Input dataset collection,Cut,wrong_category,0.05
+NEG_REV_0195,intergalactic workflow commission (iwc),Expert,Split file,Cut,reversed_workflow,0.1
+NEG_CAT_0196,intergalactic workflow commission (iwc),Expert,Input parameter,Cut,wrong_category,0.05
+NEG_REV_0197,intergalactic workflow commission (iwc),Expert,Split file,Cut,reversed_workflow,0.1
+NEG_CAT_0198,intergalactic workflow commission (iwc),Expert,Input parameter,Cut,wrong_category,0.05
+NEG_REV_0199,intergalactic workflow commission (iwc),Expert,Split file,Cut,reversed_workflow,0.1
+NEG_CAT_0200,intergalactic workflow commission (iwc),Expert,Input parameter,Cut,wrong_category,0.05

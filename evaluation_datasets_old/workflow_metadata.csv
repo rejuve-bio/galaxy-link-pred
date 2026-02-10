@@ -1,0 +1,6 @@
+metric,value
+total_workflows,667.0
+total_test_cases,10126.0
+total_negative_examples,200.0
+avg_workflow_length,16.2
+domains_covered,2.0

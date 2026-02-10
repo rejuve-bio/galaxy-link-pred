@@ -1,0 +1,201 @@
+case_id,workflow_type,complexity,current_step,incorrect_next_step,error_type,confidence_level
+NEG_REV_0001,Other,Expert,Samtools fastx,MergeSamFiles,reversed_workflow,0.1
+NEG_DOM_0002,Other,Expert,Input dataset,FastQC,wrong_domain,0.05
+NEG_REV_0003,Other,Expert,Samtools fastx,MergeSamFiles,reversed_workflow,0.1
+NEG_DOM_0004,Other,Expert,Input dataset collection,FastQC,wrong_domain,0.05
+NEG_REV_0005,Other,Complex,Bandage Image,Bandage Image,reversed_workflow,0.1
+NEG_DOM_0006,Other,Complex,Input dataset,FastQC,wrong_domain,0.05
+NEG_REV_0007,Other,Complex,MAFFT,Collapse Collection,reversed_workflow,0.1
+NEG_DOM_0008,Other,Complex,Input dataset,FastQC,wrong_domain,0.05
+NEG_REV_0009,Other,Expert,SnpSift Extract Fields,SnpEff eff:,reversed_workflow,0.1
+NEG_DOM_0010,Other,Expert,Input dataset,FastQC,wrong_domain,0.05
+NEG_REV_0011,Other,Expert,SnpSift Extract Fields,SnpEff eff:,reversed_workflow,0.1
+NEG_DOM_0012,Other,Expert,Input dataset collection,FastQC,wrong_domain,0.05
+NEG_REV_0013,Other,Simple,MAFFT,transeq,reversed_workflow,0.1
+NEG_DOM_0014,Other,Simple,Input dataset,FastQC,wrong_domain,0.05
+NEG_REV_0015,Other,Medium,HyPhy-GARD,FASTTREE,reversed_workflow,0.1
+NEG_DOM_0016,Other,Medium,Input dataset,FastQC,wrong_domain,0.05
+NEG_REV_0017,Other,Medium,Compound conversion,Split file,reversed_workflow,0.1
+NEG_DOM_0018,Other,Medium,Input dataset,FastQC,wrong_domain,0.05
+NEG_REV_0019,Other,Simple,Compound conversion,Input dataset,reversed_workflow,0.1
+NEG_DOM_0020,Other,Simple,Input dataset,FastQC,wrong_domain,0.05
+NEG_REV_0021,Other,Medium,Split file,Concatenate datasets,reversed_workflow,0.1
+NEG_DOM_0022,Other,Medium,Input dataset,FastQC,wrong_domain,0.05
+NEG_REV_0023,Other,Medium,Max SuCOS score,Split file,reversed_workflow,0.1
+NEG_DOM_0024,Other,Medium,Input dataset collection,FastQC,wrong_domain,0.05
+NEG_REV_0025,Other,Medium,Split file,Collapse Collection,reversed_workflow,0.1
+NEG_DOM_0026,Other,Medium,Input dataset,FastQC,wrong_domain,0.05
+NEG_REV_0027,Other,Expert,Select first,Remove beginning,reversed_workflow,0.1
+NEG_DOM_0028,Other,Expert,Input dataset collection,FastQC,wrong_domain,0.05
+NEG_REV_0029,Other,Medium,XChem TransFS Scoring,XChem Docking,reversed_workflow,0.1
+NEG_DOM_0030,Other,Medium,Input dataset,FastQC,wrong_domain,0.05
+NEG_REV_0031,Other,Complex,Score Pathway,Thermo,reversed_workflow,0.1
+NEG_DOM_0032,Other,Complex,Input dataset collection,FastQC,wrong_domain,0.05
+NEG_REV_0033,Other,Expert,DNA Weaver,OptDoE,reversed_workflow,0.1
+NEG_DOM_0034,Other,Expert,Input dataset,FastQC,wrong_domain,0.05
+NEG_REV_0035,Other,Complex,Pathways to SBML,RP2paths,reversed_workflow,0.1
+NEG_DOM_0036,Other,Complex,Input parameter,FastQC,wrong_domain,0.05
+NEG_REV_0037,Other,Expert,Pathway Visualiser,Rank Pathways,reversed_workflow,0.1
+NEG_DOM_0038,Other,Expert,Input parameter,FastQC,wrong_domain,0.05
+NEG_REV_0039,Other,Expert,SnpSift Extract Fields,SnpEff eff:,reversed_workflow,0.1
+NEG_DOM_0040,Other,Expert,Input dataset,FastQC,wrong_domain,0.05
+NEG_REV_0041,Other,Expert,SnpSift Extract Fields,SnpSift Extract Fields,reversed_workflow,0.1
+NEG_DOM_0042,Other,Expert,Input dataset,FastQC,wrong_domain,0.05
+NEG_REV_0043,Other,Expert,Glimmer3,NCBI BLAST+ blastp,reversed_workflow,0.1
+NEG_DOM_0044,Other,Expert,Input dataset,FastQC,wrong_domain,0.05
+NEG_REV_0045,Other,Expert,NCBI BLAST+ blastp,NCBI BLAST+ blastp,reversed_workflow,0.1
+NEG_DOM_0046,Other,Expert,Input dataset,FastQC,wrong_domain,0.05
+NEG_REV_0047,Other,Expert,NCBI BLAST+ blastp,NCBI BLAST+ blastp,reversed_workflow,0.1
+NEG_DOM_0048,Other,Expert,Input dataset,FastQC,wrong_domain,0.05
+NEG_REV_0049,Other,Expert,Glimmer3,jackhmmer,reversed_workflow,0.1
+NEG_DOM_0050,Other,Expert,Input dataset,FastQC,wrong_domain,0.05
+NEG_REV_0051,Alignment,Expert,ExportToSpreadsheet,MeasureImageIntensity,reversed_workflow,0.1
+NEG_DOM_0052,Alignment,Expert,Starting Modules,Input dataset,wrong_domain,0.05
+NEG_REV_0053,Other,Expert,Datamash,Datamash,reversed_workflow,0.1
+NEG_DOM_0054,Other,Expert,Input dataset,FastQC,wrong_domain,0.05
+NEG_REV_0055,Other,Medium,Datamash,Text reformatting,reversed_workflow,0.1
+NEG_DOM_0056,Other,Medium,Copernicus Essential Climate Variables,FastQC,wrong_domain,0.05
+NEG_REV_0057,Other,Medium,Compute GLM on community data,Calculate presence absence table,reversed_workflow,0.1
+NEG_DOM_0058,Other,Medium,Input dataset,FastQC,wrong_domain,0.05
+NEG_REV_0059,Other,Medium,Map with minimap2,Input dataset,reversed_workflow,0.1
+NEG_DOM_0060,Other,Medium,Input dataset,FastQC,wrong_domain,0.05
+NEG_REV_0061,Other,Complex,Racon,BAM-to-SAM,reversed_workflow,0.1
+NEG_DOM_0062,Other,Complex,Input dataset,FastQC,wrong_domain,0.05
+NEG_REV_0063,Other,Expert,Bandage Image,Bandage Info,reversed_workflow,0.1
+NEG_DOM_0064,Other,Expert,Input dataset,FastQC,wrong_domain,0.05
+NEG_REV_0065,Other,Medium,Replace Text,Reverse,reversed_workflow,0.1
+NEG_DOM_0066,Other,Medium,Input dataset,FastQC,wrong_domain,0.05
+NEG_REV_0067,Other,Complex,Replace,NetCDF xarray Selection,reversed_workflow,0.1
+NEG_DOM_0068,Other,Complex,Input dataset,FastQC,wrong_domain,0.05
+NEG_REV_0069,Other,Expert,ChiRA extract,ChiRA qauntify,reversed_workflow,0.1
+NEG_DOM_0070,Other,Expert,Input dataset,FastQC,wrong_domain,0.05
+NEG_REV_0071,Other,Expert,ChiRA extract,ChiRA qauntify,reversed_workflow,0.1
+NEG_DOM_0072,Other,Expert,Input dataset,FastQC,wrong_domain,0.05
+NEG_REV_0073,Other,Complex,Bowtie2,SPAdes,reversed_workflow,0.1
+NEG_DOM_0074,Other,Complex,Input dataset,FastQC,wrong_domain,0.05
+NEG_REV_0075,Other,Medium,"Filter SAM or BAM, output SAM or BAM",Map with BWA-MEM,reversed_workflow,0.1
+NEG_DOM_0076,Other,Medium,Input dataset,FastQC,wrong_domain,0.05
+NEG_REV_0077,Other,Expert,Shovill,SamToFastq,reversed_workflow,0.1
+NEG_DOM_0078,Other,Expert,fastp,FastQC,wrong_domain,0.05
+NEG_REV_0079,Other,Medium,Convert Kraken,Kraken2,reversed_workflow,0.1
+NEG_DOM_0080,Other,Medium,Input dataset,FastQC,wrong_domain,0.05
+NEG_REV_0081,Other,Complex,Shovill,SamToFastq,reversed_workflow,0.1
+NEG_DOM_0082,Other,Complex,FASTA Merge Files and Filter Unique Sequences,FastQC,wrong_domain,0.05
+NEG_REV_0083,Other,Expert,Sort,Sort,reversed_workflow,0.1
+NEG_DOM_0084,Other,Expert,Input dataset collection,FastQC,wrong_domain,0.05
+NEG_REV_0085,Other,Expert,SnpEff eff:,Replace Text,reversed_workflow,0.1
+NEG_DOM_0086,Other,Expert,Input dataset collection,FastQC,wrong_domain,0.05
+NEG_REV_0087,Other,Expert,Lofreq filter,SnpEff eff:,reversed_workflow,0.1
+NEG_DOM_0088,Other,Expert,Input dataset collection,FastQC,wrong_domain,0.05
+NEG_REV_0089,Other,Complex,Lofreq filter,Call variants,reversed_workflow,0.1
+NEG_DOM_0090,Other,Complex,Input dataset collection,FastQC,wrong_domain,0.05
+NEG_REV_0091,Other,Expert,Lofreq filter,Call variants,reversed_workflow,0.1
+NEG_DOM_0092,Other,Expert,Input dataset collection,FastQC,wrong_domain,0.05
+NEG_REV_0093,Alignment,Expert,ExportToSpreadsheet,SaveImages,reversed_workflow,0.1
+NEG_DOM_0094,Alignment,Expert,Starting Modules,Input dataset,wrong_domain,0.05
+NEG_REV_0095,Other,Expert,Transpose,Unique,reversed_workflow,0.1
+NEG_DOM_0096,Other,Expert,Input dataset,FastQC,wrong_domain,0.05
+NEG_REV_0097,Other,Expert,Column Join,climate stripes,reversed_workflow,0.1
+NEG_DOM_0098,Other,Expert,Input dataset,FastQC,wrong_domain,0.05
+NEG_REV_0099,Other,Simple,Convert Kraken,Kraken2,reversed_workflow,0.1
+NEG_DOM_0100,Other,Simple,Kraken2,FastQC,wrong_domain,0.05
+NEG_REV_0101,Other,Medium,Apply rules,Faster Download and Extract Reads in FASTQ,reversed_workflow,0.1
+NEG_DOM_0102,Other,Medium,Input dataset,FastQC,wrong_domain,0.05
+NEG_REV_0103,Other,Expert,bcftools consensus,Compute,reversed_workflow,0.1
+NEG_DOM_0104,Other,Expert,Input dataset collection,FastQC,wrong_domain,0.05
+NEG_REV_0105,Other,Complex,Symmetric Plot,Phyloseq Abundance Taxonomy,reversed_workflow,0.1
+NEG_DOM_0106,Other,Complex,Convert BIOM,FastQC,wrong_domain,0.05
+NEG_REV_0107,Other,Expert,Pangolin,Concatenate datasets,reversed_workflow,0.1
+NEG_DOM_0108,Other,Expert,Input dataset collection,FastQC,wrong_domain,0.05
+NEG_REV_0109,Other,Expert,GmxRms,GmxTrjconvStr,reversed_workflow,0.1
+NEG_DOM_0110,Other,Expert,Pdb,FastQC,wrong_domain,0.05
+NEG_REV_0111,Other,Expert,Cbind,Cbind,reversed_workflow,0.1
+NEG_DOM_0112,Other,Expert,Input dataset collection,FastQC,wrong_domain,0.05
+NEG_REV_0113,Other,Simple,Samtools flagstat,SamToFastq,reversed_workflow,0.1
+NEG_DOM_0114,Other,Simple,Input dataset,FastQC,wrong_domain,0.05
+NEG_REV_0115,Other,Expert,Bandage Image,Bandage Image,reversed_workflow,0.1
+NEG_DOM_0116,Other,Expert,Input dataset,FastQC,wrong_domain,0.05
+NEG_REV_0117,Other,Medium,FastQC,FastQC,reversed_workflow,0.1
+NEG_DOM_0118,Other,Medium,Input dataset,FastQC,wrong_domain,0.05
+NEG_REV_0119,Other,Simple,Meryl,Meryl,reversed_workflow,0.1
+NEG_DOM_0120,Other,Simple,Input dataset,FastQC,wrong_domain,0.05
+NEG_REV_0121,Other,Medium,fastp,Input dataset,reversed_workflow,0.1
+NEG_DOM_0122,Other,Medium,Input dataset,FastQC,wrong_domain,0.05
+NEG_REV_0123,Other,Medium,Quast,Bandage Image,reversed_workflow,0.1
+NEG_DOM_0124,Other,Medium,Input dataset,FastQC,wrong_domain,0.05
+NEG_REV_0125,Other,Complex,"Racon polish with Illumina reads (R1 only), x2",Fasta Statistics,reversed_workflow,0.1
+NEG_DOM_0126,Other,Complex,Input dataset,FastQC,wrong_domain,0.05
+NEG_REV_0127,Other,Complex,Map with minimap2,Racon,reversed_workflow,0.1
+NEG_DOM_0128,Other,Complex,Input dataset,FastQC,wrong_domain,0.05
+NEG_REV_0129,Other,Medium,Map with minimap2,Racon,reversed_workflow,0.1
+NEG_DOM_0130,Other,Medium,Input dataset,FastQC,wrong_domain,0.05
+NEG_REV_0131,Other,Simple,Busco,Input dataset,reversed_workflow,0.1
+NEG_DOM_0132,Other,Simple,Input dataset,FastQC,wrong_domain,0.05
+NEG_REV_0133,Other,Complex,Assembly polishing,Assembly with Flye,reversed_workflow,0.1
+NEG_DOM_0134,Other,Complex,Input dataset,FastQC,wrong_domain,0.05
+NEG_REV_0135,Other,Expert,Symmetric Plot,Phyloseq Abundance Taxonomy,reversed_workflow,0.1
+NEG_DOM_0136,Other,Expert,Input dataset collection,FastQC,wrong_domain,0.05
+NEG_REV_0137,Other,Expert,Phyloseq Network Plot,Phyloseq Abundance Taxonomy,reversed_workflow,0.1
+NEG_DOM_0138,Other,Expert,Input dataset collection,FastQC,wrong_domain,0.05
+NEG_REV_0139,Other,Complex,Purge overlaps,Purge overlaps,reversed_workflow,0.1
+NEG_DOM_0140,Other,Complex,Input dataset,FastQC,wrong_domain,0.05
+NEG_REV_0141,Other,Expert,JQ,Download image,reversed_workflow,0.1
+NEG_DOM_0142,Other,Expert,Input parameter,FastQC,wrong_domain,0.05
+NEG_REV_0143,Other,Expert,Score docked poses using SuCOS,Collapse Collection,reversed_workflow,0.1
+NEG_DOM_0144,Other,Expert,Input parameter,FastQC,wrong_domain,0.05
+NEG_REV_0145,Other,Expert,Generate MD topologies for small molecules,AnteChamber,reversed_workflow,0.1
+NEG_DOM_0146,Other,Expert,Input parameter,FastQC,wrong_domain,0.05
+NEG_REV_0147,Other,Expert,Cut,Collapse Collection,reversed_workflow,0.1
+NEG_DOM_0148,Other,Expert,Input parameter,FastQC,wrong_domain,0.05
+NEG_REV_0149,Other,Expert,GROMACS simulation,Concatenate datasets,reversed_workflow,0.1
+NEG_DOM_0150,Other,Expert,Input dataset,FastQC,wrong_domain,0.05
+NEG_REV_0151,Other,Expert,Text reformatting,Text reformatting,reversed_workflow,0.1
+NEG_DOM_0152,Other,Expert,NetCDF xarray Metadata Info,FastQC,wrong_domain,0.05
+NEG_REV_0153,Other,Expert,Image Montage,Merge collections,reversed_workflow,0.1
+NEG_DOM_0154,Other,Expert,Input parameter,FastQC,wrong_domain,0.05
+NEG_REV_0155,Other,Simple,Input dataset,Input dataset,reversed_workflow,0.1
+NEG_DOM_0156,Other,Simple,Input dataset,FastQC,wrong_domain,0.05
+NEG_REV_0157,Other,Expert,GmxImage,GmxRgyr,reversed_workflow,0.1
+NEG_DOM_0158,Other,Expert,Pdb,FastQC,wrong_domain,0.05
+NEG_REV_0159,Other,Simple,BabelMinimize,BabelAddHydrogens,reversed_workflow,0.1
+NEG_DOM_0160,Other,Simple,Ligand,FastQC,wrong_domain,0.05
+NEG_REV_0161,Other,Expert,GmxTrjconvStr,GmxRms,reversed_workflow,0.1
+NEG_DOM_0162,Other,Expert,Pdb,FastQC,wrong_domain,0.05
+NEG_REV_0163,Other,Expert,BabelConvert,ExtractModelPdbqt,reversed_workflow,0.1
+NEG_DOM_0164,Other,Expert,Pdb,FastQC,wrong_domain,0.05
+NEG_REV_0165,Other,Expert,CpptrajRgyr,CpptrajRms,reversed_workflow,0.1
+NEG_DOM_0166,Other,Expert,Pdb,FastQC,wrong_domain,0.05
+NEG_REV_0167,Other,Expert,CpptrajRgyr,CpptrajRms,reversed_workflow,0.1
+NEG_DOM_0168,Other,Expert,Pdb,FastQC,wrong_domain,0.05
+NEG_REV_0169,Other,Expert,ProcessMdout,SanderMdrun,reversed_workflow,0.1
+NEG_DOM_0170,Other,Expert,LeapGenTop,FastQC,wrong_domain,0.05
+NEG_REV_0171,Other,Medium,Meryl,Meryl,reversed_workflow,0.1
+NEG_DOM_0172,Other,Medium,Input dataset collection,FastQC,wrong_domain,0.05
+NEG_REV_0173,Other,Expert,Parse parameter value,Busco,reversed_workflow,0.1
+NEG_DOM_0174,Other,Expert,Input dataset,FastQC,wrong_domain,0.05
+NEG_REV_0175,Other,Expert,Purge overlaps,Map with minimap2,reversed_workflow,0.1
+NEG_DOM_0176,Other,Expert,Input dataset collection,FastQC,wrong_domain,0.05
+NEG_REV_0177,Other,Complex,Busco,Concatenate datasets,reversed_workflow,0.1
+NEG_DOM_0178,Other,Complex,Input dataset,FastQC,wrong_domain,0.05
+NEG_REV_0179,Other,Expert,PretextMap,Filter and merge,reversed_workflow,0.1
+NEG_DOM_0180,Other,Expert,Input dataset,FastQC,wrong_domain,0.05
+NEG_REV_0181,Other,Medium,DESeq2,featureCounts,reversed_workflow,0.1
+NEG_DOM_0182,Other,Medium,Download and Extract Reads in FASTA/Q,FastQC,wrong_domain,0.05
+NEG_REV_0183,Other,Medium,fastp,MultiQC,reversed_workflow,0.1
+NEG_DOM_0184,Other,Medium,Input dataset collection,FastQC,wrong_domain,0.05
+NEG_REV_0185,Other,Complex,Stacks2: populations,Samtools stats,reversed_workflow,0.1
+NEG_DOM_0186,Other,Complex,Input dataset,FastQC,wrong_domain,0.05
+NEG_REV_0187,Other,Complex,Stacks2: gstacks,Stacks2: tsv2bam,reversed_workflow,0.1
+NEG_DOM_0188,Other,Complex,Input dataset collection,FastQC,wrong_domain,0.05
+NEG_REV_0189,Other,Medium,Stacks2: gstacks,Stacks2: tsv2bam,reversed_workflow,0.1
+NEG_DOM_0190,Other,Medium,Input dataset collection,FastQC,wrong_domain,0.05
+NEG_REV_0191,Other,Complex,MultiQC,Samtools stats,reversed_workflow,0.1
+NEG_DOM_0192,Other,Complex,Input dataset,FastQC,wrong_domain,0.05
+NEG_REV_0193,Other,Simple,Stacks2: gstacks,Input dataset,reversed_workflow,0.1
+NEG_DOM_0194,Other,Simple,Input dataset collection,FastQC,wrong_domain,0.05
+NEG_REV_0195,Other,Expert,Lofreq filter,Call variants,reversed_workflow,0.1
+NEG_DOM_0196,Other,Expert,Input dataset collection,FastQC,wrong_domain,0.05
+NEG_REV_0197,Other,Expert,Sort,Split file,reversed_workflow,0.1
+NEG_DOM_0198,Other,Expert,Input dataset collection,FastQC,wrong_domain,0.05
+NEG_REV_0199,Other,Expert,bcftools consensus,Cut,reversed_workflow,0.1
+NEG_DOM_0200,Other,Expert,Input dataset collection,FastQC,wrong_domain,0.05
